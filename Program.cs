@@ -17,6 +17,21 @@ namespace _4
             ciudades.Add(45, "Buenos Aires");
             ciudades.Add(78, " Madrid");
 
+            int Buscar = 78;
+
+            if (ciudades.ContainsKey(Buscar))
+            {
+                string cuidad = ciudades[Buscar];
+                Console.WriteLine("La cuidad con el codigo: " + Buscar + " es: " + cuidad);
+            }
+            else
+            {
+                Console.WriteLine(" no existe ninguna cuidad registrada coon ese codigo");
+            }
+
+                
+
+
         }
     }
 }
